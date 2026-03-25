@@ -7,7 +7,7 @@ document.body.appendChild(list)
 
 let noChange = "No differences found"
 
-compareBtn.addEventListener("click",()=>{
+compareBtn.addEventListener("click",function(){
     if (expected.length != actual.length && expected != actual){
         list.className = "change"
         let lineLength = console.log("Length differs:"+"<"+expected.length+","+ "<"+actual.length)
